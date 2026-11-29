@@ -532,6 +532,8 @@ anicraft	Classic tweens with eight easing presets and custom ease curves, plus s
 	Could not check for developer builds.	დეველოპერული აწყობების შემოწმება ვერ მოხერხდა.
 	No developer builds are available yet.	დეველოპერული აწყობები ჯერ ხელმისაწვდომი არ არის.
 	The developer channel is updated automatically every night with the latest code. It may have bugs, performance and stability issues, and unfinished work. Please use the stable channel for important work.	დეველოპერული არხი ყოველ ღამე ავტომატურად განახლდება უახლესი კოდით. მასში შეიძლება იყოს შეცდომები, წარმადობისა და სტაბილურობის პრობლემები და დაუსრულებელი ფუნქციები. მნიშვნელოვანი სამუშაოსთვის გამოიყენეთ სტაბილური არხი.
+	The developer channel is updated automatically every night with the latest code. {warning} Please use the stable channel for important work.	დეველოპერული არხი ყოველ ღამე ავტომატურად განახლდება უახლესი კოდით. {warning} მნიშვნელოვანი სამუშაოსთვის გამოიყენეთ სტაბილური არხი.
+	It may have bugs, performance and stability issues, and unfinished work.	მასში შეიძლება იყოს შეცდომები, წარმადობისა და სტაბილურობის პრობლემები და დაუსრულებელი ფუნქციები.
 
 # Approved consent Copy A: translated paragraphs.
 	Developer builds let you try new work early, but they will have bugs and may lose unsaved work.	დეველოპერული აწყობები სიახლეების ადრე გამოცდის საშუალებას გაძლევთ, თუმცა მათში იქნება ხარვეზები და შესაძლოა შეუნახავი ნამუშევარი დაიკარგოს.
