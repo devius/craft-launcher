@@ -559,42 +559,42 @@ anicraft	Classic tweens with eight easing presets and custom ease curves, plus s
 	No announcements	განცხადებები არ არის
 @plural	Announcements, {n} unread|Announcements, {n} unread	განცხადებები, {n} წაუკითხავი|განცხადებები, {n} წაუკითხავი
 # Going back from a copy whose version has no release of its own (English fallback; translations are maintained in craft-i18n).
-	Go back to {version}?	Go back to {version}?
-	{app} {installed} isn't published, so if going back to {chosen} fails, the launcher reinstalls {fallback} instead. That's most likely the version you have.	{app} {installed} isn't published, so if going back to {chosen} fails, the launcher reinstalls {fallback} instead. That's most likely the version you have.
-	Go back	Go back
-	{app} {version} isn't published any more, so it couldn't be put back if going back fails.	{app} {version} isn't published any more, so it couldn't be put back if going back fails.
-	Going back to an older version of {app} isn't available for this kind of install yet.	Going back to an older version of {app} isn't available for this kind of install yet.
-@msg	Verification of this Developer Build is waiting for the server’s retry deadline. Refreshing the catalog does not bypass that wait.	Verification of this Developer Build is waiting for the server’s retry deadline. Refreshing the catalog does not bypass that wait.
+	Go back to {version}?	დაბრუნდეთ ვერსიაზე {version}?
+	{app} {installed} isn't published, so if going back to {chosen} fails, the launcher reinstalls {fallback} instead. That's most likely the version you have.	{app} {installed} გამოქვეყნებული არ არის, ამიტომ თუ {chosen} ვერსიაზე დაბრუნება ვერ მოხერხდა, ArtCraft Launcher ამის ნაცვლად ხელახლა დააინსტალირებს {fallback} ვერსიას. დიდი ალბათობით, სწორედ ეს ვერსია გაქვთ.
+	Go back	დაბრუნება
+	{app} {version} isn't published any more, so it couldn't be put back if going back fails.	{app} {version} აღარ არის გამოქვეყნებული, ამიტომ თუ დაბრუნება ვერ მოხერხდა, მისი აღდგენა შეუძლებელი იქნება.
+	Going back to an older version of {app} isn't available for this kind of install yet.	ინსტალაციის ამ ტიპისთვის {app}-ის ძველ ვერსიაზე დაბრუნება ჯერ მიუწვდომელია.
+@msg	Verification of this Developer Build is waiting for the server’s retry deadline. Refreshing the catalog does not bypass that wait.	ამ დეველოპერული აწყობის გადამოწმება სერვერის მიერ დადგენილ ხელახლა ცდის ვადას ელოდება. კატალოგის განახლება ამ ლოდინს ვერ გამოტოვებს.
 
 # Developer Builds card and operation feedback
-	Available · {date}	Available · {date}
-	Available: {version}	Available: {version}
-	Build details	Build details
-	Build info is outdated.	Build info is outdated.
-	Check for updates.	Check for updates.
-	Couldn’t check {app} for updates: {reason}	Couldn’t check {app} for updates: {reason}
-	Couldn’t finish installing the {app} developer build: {reason}	Couldn’t finish installing the {app} developer build: {reason}
-	Couldn’t finish uninstalling the {app} developer build: {reason}	Couldn’t finish uninstalling the {app} developer build: {reason}
-	Couldn’t open the {app} developer build: {reason}	Couldn’t open the {app} developer build: {reason}
-	Couldn’t show the {app} developer build: {reason}	Couldn’t show the {app} developer build: {reason}
-	Couldn’t verify the latest build.	Couldn’t verify the latest build.
-	Installed · {date}	Installed · {date}
-	Installed: {version}	Installed: {version}
-	Last seen	Last seen
-	Last seen · {date}	Last seen · {date}
-	Last seen: {version}	Last seen: {version}
-	No verified build information.	No verified build information.
-	Not checked yet.	Not checked yet.
-	This build can’t be installed.	This build can’t be installed.
-	Update available · {date}	Update available · {date}
-	Wait for the next check.	Wait for the next check.
-	{app} developer build: {reason}	{app} developer build: {reason}
-	Check for updates to install.	Check for updates to install.
-	Show in folder	Show in folder
-	Check details	Check details
-	Couldn’t check for developer builds.	Couldn’t check for developer builds.
-	Developer builds need attention.	Developer builds need attention.
-	No developer builds available · checked {ago}	No developer builds available · checked {ago}
-	Some apps couldn’t be checked.	Some apps couldn’t be checked.
-	Some apps still need to be checked.	Some apps still need to be checked.
-	Try checking again.	Try checking again.
+	Available · {date}	ხელმისაწვდომია · {date}
+	Available: {version}	ხელმისაწვდომია: {version}
+	Build details	აწყობის დეტალები
+	Build info is outdated.	აწყობის ინფორმაცია მოძველებულია.
+	Check for updates.	შეამოწმეთ განახლებები.
+	Couldn’t check {app} for updates: {reason}	{app}-ის განახლებების შემოწმება ვერ მოხერხდა: {reason}
+	Couldn’t finish installing the {app} developer build: {reason}	{app}-ის დეველოპერული აწყობის ინსტალაციის დასრულება ვერ მოხერხდა: {reason}
+	Couldn’t finish uninstalling the {app} developer build: {reason}	{app}-ის დეველოპერული აწყობის დეინსტალაციის დასრულება ვერ მოხერხდა: {reason}
+	Couldn’t open the {app} developer build: {reason}	{app}-ის დეველოპერული აწყობა ვერ გაიხსნა: {reason}
+	Couldn’t show the {app} developer build: {reason}	{app}-ის დეველოპერული აწყობის ჩვენება ვერ მოხერხდა: {reason}
+	Couldn’t verify the latest build.	უახლესი აწყობის გადამოწმება ვერ მოხერხდა.
+	Installed · {date}	დაინსტალირებულია · {date}
+	Installed: {version}	დაინსტალირებულია: {version}
+	Last seen	ბოლოს აღმოჩენილი
+	Last seen · {date}	ბოლოს აღმოჩენილი · {date}
+	Last seen: {version}	ბოლოს აღმოჩენილი: {version}
+	No verified build information.	გადამოწმებული ინფორმაცია აწყობის შესახებ არ არის.
+	Not checked yet.	ჯერ არ შემოწმებულა.
+	This build can’t be installed.	ამ აწყობის ინსტალაცია შეუძლებელია.
+	Update available · {date}	ხელმისაწვდომია განახლება · {date}
+	Wait for the next check.	დაელოდეთ შემდეგ შემოწმებას.
+	{app} developer build: {reason}	{app}-ის დეველოპერული აწყობა: {reason}
+	Check for updates to install.	ინსტალაციისთვის შეამოწმეთ განახლებები.
+	Show in folder	საქაღალდეში ჩვენება
+	Check details	შემოწმების დეტალები
+	Couldn’t check for developer builds.	დეველოპერული აწყობების შემოწმება ვერ მოხერხდა.
+	Developer builds need attention.	დეველოპერული აწყობები ყურადღებას საჭიროებს.
+	No developer builds available · checked {ago}	დეველოპერული აწყობები ხელმისაწვდომი არ არის · შემოწმდა {ago}
+	Some apps couldn’t be checked.	ზოგიერთი აპლიკაციის შემოწმება ვერ მოხერხდა.
+	Some apps still need to be checked.	ზოგიერთი აპლიკაცია ჯერ კიდევ შესამოწმებელია.
+	Try checking again.	სცადეთ ხელახლა შემოწმება.
