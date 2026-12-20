@@ -672,7 +672,7 @@ stencilcraft	Vinyl, stencil and laser cut studio	ვინილის, ტრ�
 	Sort available: {order}	სორტირება: {order}
 	No stable release	სტაბილური გამოშვება არ არის
 	Featured	გამორჩეული
-	Match suite follows the theme chosen in ThemeCraft.	„ნაკრების თემა“ მიჰყვება ThemeCraft-ში არჩეულ თემას.
+	Match suite follows the theme chosen in ThemeCraft.	„ნაკრების მიხედვით“ მიჰყვება ThemeCraft-ში არჩეულ თემას.
 	Logo	ლოგო
 	The ArtCraft logo in the header.	ArtCraft-ის ლოგო ფანჯრის ზედა ზოლში.
 	Wordmark	ტექსტური ლოგო
@@ -970,7 +970,7 @@ stencilcraft	Vinyl, stencil and laser cut studio	ვინილის, ტრ�
 	Themes	თემები
 	Show	ჩვენება
 	Hide	დამალვა
-	Match suite	ნაკრების თემა
+	Match suite	ნაკრების მიხედვით
 	{name} copy	{name} (ასლი)
 	The copy could not be given an id.	ასლს იდენტიფიკატორი ვერ მიენიჭა.
 	That change would make the theme invalid: {error}	ეს ცვლილება თემას არასწორს გახდიდა: {error}
